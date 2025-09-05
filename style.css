@@ -1,0 +1,124 @@
+/* Background with pattern */
+body {
+  margin: 0;
+  font-family: "French Script MT", cursive;
+  background: url("https://www.toptal.com/designers/subtlepatterns/patterns/symphony.png");
+  color: #333;
+  text-align: center;
+}
+
+/* Header */
+header {
+  background: #fef9c3; /* pastel yellow */
+  padding: 30px;
+  color: #333;
+  border-bottom: 4px solid #cdb4db;
+}
+
+header h1 {
+  margin: 0;
+  font-size: 3rem;
+}
+
+header p {
+  margin: 5px 0 0;
+  font-size: 1.5rem;
+}
+
+/* To-Do App Section */
+.todo-app {
+  background: white;
+  margin: 30px auto;
+  padding: 25px;
+  border-radius: 15px;
+  max-width: 500px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+}
+
+.todo-app h2 {
+  margin-bottom: 15px;
+  color: #6d597a;
+  font-size: 2rem;
+}
+
+.input-group {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 15px;
+}
+
+input {
+  flex: 1;
+  padding: 10px;
+  border-radius: 8px;
+  border: 2px solid #a2d2ff;
+  font-size: 1.2rem;
+}
+
+button {
+  background: #cdb4db;
+  border: none;
+  padding: 10px 15px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 1.2rem;
+  transition: all 0.3s ease;
+  color: #333;
+}
+
+button:hover {
+  background: #a2d2ff;
+  color: #fff;
+  box-shadow: 0 0 10px #a2d2ff;
+}
+
+/* Task List */
+ul {
+  list-style: none;
+  padding: 0;
+}
+
+li {
+  background: #fef9c3;
+  margin: 8px 0;
+  padding: 12px;
+  border-radius: 10px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 1.4rem;
+  transition: background 0.3s;
+}
+
+li.completed {
+  text-decoration: line-through;
+  background: #d1d1d1;
+  color: #555;
+}
+
+li .icons {
+  display: flex;
+  gap: 10px;
+}
+
+li .icons button {
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  font-size: 1.2rem;
+  transition: transform 0.3s;
+}
+
+li .icons button:hover {
+  transform: scale(1.2);
+  color: #6d597a;
+}
+
+/* Footer */
+footer {
+  background: #cdb4db;
+  padding: 15px;
+  margin-top: 30px;
+  font-size: 1.2rem;
+}
